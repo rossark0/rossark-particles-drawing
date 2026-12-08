@@ -8,6 +8,12 @@ This is lou. Her face is thousands of small white dots, and so is everything she
 
 The skill turns any image into dots like these: a photo, an illustration, or an SVG the agent writes itself, even line by line while it is still writing its reply.
 
+<a href="assets/demo.mp4">
+<img width="560" alt="Photos of a tiger, a red fox, a lion, an elephant, the Statue of Liberty, a golden retriever and a cat, each drawn in white dots, flowing from one into the next and turning to follow the pointer" src="assets/demo.gif" />
+</a>
+
+Real photos drawn in dots, one flowing into the next and turning to follow the pointer. Rendered with the engine in this repo ([MP4](assets/demo.mp4)).
+
 ## Install
 
 ```bash
@@ -41,6 +47,18 @@ The motion matters as much as the picture. When a drawing grows or changes, dots
 4. **Turning.** Light shifts as the drawing turns, and dots squeezed together by the turn thin out.
 5. **No teleport.** Every change flows, dot by dot, and a per-frame audit checks it.
 
+## Credits
+
+The demo is drawn from these photos on Wikimedia Commons. It is a derivative of them and is shared under CC BY-SA 4.0.
+
+- Tiger: [Charles J. Sharp](https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg), CC BY-SA 4.0
+- Red fox: [ClaudiaTen](https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg), CC BY-SA 4.0
+- Lion: [Giles Laurent](https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg), CC BY-SA 4.0
+- Elephant: [Bernard DUPONT from FRANCE](https://commons.wikimedia.org/wiki/File:African_Elephant_(Loxodonta_africana)_male_(17289351322).jpg), CC BY-SA 2.0
+- Statue of Liberty: [AskALotl](https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg), CC0
+- Golden retriever: [Janneke Vreugdenhil, derivative by Anka Friedrich](https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg), public domain
+- Cat: [Alvesgaspar](https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg), CC BY-SA 3.0
+
 ## License
 
-MIT
+MIT for the code. The demo video and GIF: CC BY-SA 4.0, see Credits.
